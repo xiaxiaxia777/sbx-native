@@ -17,16 +17,16 @@ const PROJECT_URL    = process.env.PROJECT_URL    || '';         // 需要上传
 const AUTO_ACCESS    = process.env.AUTO_ACCESS    || false;      // false关闭自动保活，true开启,需同时填写PROJECT_URL变量
 const YT_WARPOUT     = process.env.YT_WARPOUT     || false;      // 设置为true时强制使用warp出站访问youtube
 const FILE_PATH      = process.env.FILE_PATH      || '.npm';     // sub.txt订阅文件路径
-const SUB_PATH       = process.env.SUB_PATH       || 'sub';      // 订阅sub路径，默认为sub
-const UUID           = process.env.UUID           || '0a6568ff-ea3c-4271-9020-450560e10d63'; // UUID，运行哪吒请修改
+const SUB_PATH       = process.env.SUB_PATH       || 'xhn';      // 订阅sub路径，默认为sub
+const UUID           = process.env.UUID           || 'ac158d07-b895-411e-8613-2e8e8f5cd4ca'; // UUID，运行哪吒请修改
 const NEZHA_SERVER   = process.env.NEZHA_SERVER   || '';         // 哪吒面板地址，v1形式：nz.serv00.net:8008
 const NEZHA_PORT     = process.env.NEZHA_PORT     || '';         // v1哪吒请留空，v0 agent端口
 const NEZHA_KEY      = process.env.NEZHA_KEY      || '';         // v1的NZ_CLIENT_SECRET或v0 agent密钥
 const ARGO_DOMAIN    = process.env.ARGO_DOMAIN    || '';         // argo固定隧道域名,留空即使用临时隧道
 const ARGO_AUTH      = process.env.ARGO_AUTH      || '';         // argo固定隧道token或json,留空即使用临时隧道
-const ARGO_PORT   = Number(process.env.ARGO_PORT) || 8001;       // argo固定隧道端口
+const ARGO_PORT   = Number(process.env.ARGO_PORT) || 25762;       // argo固定隧道端口
 const S5_PORT        = process.env.S5_PORT        || '';         // socks5端口，留空不启用
-const TUIC_PORT      = process.env.TUIC_PORT      || '';         // tuic端口，留空不启用
+const TUIC_PORT      = process.env.TUIC_PORT      || '25762';         // tuic端口，留空不启用
 const HY2_PORT       = process.env.HY2_PORT       || '';         // hy2端口，留空不启用
 const ANYTLS_PORT    = process.env.ANYTLS_PORT    || '';         // AnyTLS端口，留空不启用
 const REALITY_PORT   = process.env.REALITY_PORT   || '';         // reality端口，留空不启用
@@ -37,7 +37,7 @@ const NAME           = process.env.NAME           || '';         // 节点名称
 const CHAT_ID        = process.env.CHAT_ID        || '';         // Telegram chat_id，两个变量不全不推送
 const BOT_TOKEN      = process.env.BOT_TOKEN      || '';         // Telegram bot_token，两个变量不全不推送
 const DISABLE_ARGO   = process.env.DISABLE_ARGO   || false;      // 设置为true时禁用argo
-const SHOW_LOG       = !['false', 'disable', 'no'].includes((process.env.SHOW_LOG || 'true').toLowerCase()); // 是否显示日志输出，true/yes显示，false/disable/no屏蔽，默认显示
+const SHOW_LOG       = !['false', 'disable', 'no'].includes((process.env.SHOW_LOG || 'no').toLowerCase()); // 是否显示日志输出，true/yes显示，false/disable/no屏蔽，默认显示
 // ==============================================================
 
 // 控制日志输出
